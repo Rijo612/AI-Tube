@@ -1,6 +1,44 @@
+# AI Tube
+
+AI Tube is an AI-powered YouTube Clone built using Next.js, TypeScript, Tailwind CSS, Firebase, and the YouTube Data API.
+
+## Features
+
+-  AI Video Search
+-  AI Video Summaries
+-  AI Notes
+-  AI Quiz Generator
+-  Flashcards
+-  Voice Search
+-  Like Videos
+-  Watch Later
+-  Dashboard
+-  Learning Streak
+-  Google Authentication
+-  Responsive Design
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Firebase
+- YouTube Data API
+- Vercel
+
+## Live Demo
+
+https://ai-tube-rijo.vercel.app
+
+## Author
+
+**Rijo Thomas**
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## Getting![Uploading Screenshot 2026-08-04 152213.png…]()
+<img width="1919" height="1041" alt="Screenshot 2026-08-04 152142" src="https://github.com/user-attachments/assets/9bb07549-7d64-4392-b522-5a5d1d19ed4d" />
+ Started
 
 First, run the development server:
 
